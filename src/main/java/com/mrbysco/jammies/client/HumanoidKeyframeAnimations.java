@@ -40,7 +40,7 @@ public class HumanoidKeyframeAnimations {
 					float f1 = f - keyframe.timestamp();
 					float f2;
 					if (j != i) {
-						f2 = Mth.clamp(f1 / (keyframe1.timestamp() - keyframe.timestamp()), 0.0F, 1.0F);
+						f2 = Math.clamp(f1 / (keyframe1.timestamp() - keyframe.timestamp()), 0.0F, 1.0F);
 					} else {
 						f2 = 0.0F;
 					}
