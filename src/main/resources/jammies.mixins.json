@@ -8,7 +8,7 @@
     "LivingEntityMixin"
   ],
   "client": [
-    "client.AbstractZombieModelMixin",
+    "client.ZombieModelMixin",
     "client.SkeletonModelMixin"
   ],
   "injectors": {
